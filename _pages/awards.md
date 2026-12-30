@@ -5,10 +5,13 @@ permalink: /awards/
 author_profile: true
 ---
 
-* **Best Student Presenter Award**, International Conference on Mathematical Sciences and Computational Intelligence
-(ICMSCI), *(2026)* [[Certificate]](/files/award_2026.pdf)  
-  *Brief one-line description of the award or achievement.*
+* **Best Student Presenter Award**
+International Conference on Mathematical Sciences and Computational Intelligence (ICMSCI).
+jointly issued by the Department of Mathematics, P.G.D.A.V. College, University of Delhi, Indian Institute of Technology (IIT), Mandi & National Institute of Technology (NIT), Uttarakhand. *(2026)* [[Certificate]](/files/ICMSCI-2026_best_student_presenter.pdf)
 
-* **Best Poster / Paper Presentation**, Conference Name *(2025)* [[Certificate]](/files/poster_2025.pdf)
+* **Academic Prize Winner for University Examination 2025 in Physics**
+Issued by Deshbandhu College, University of Delhi. *(2026)* [[Certificate]](/files/poster_2025.pdf)
 
-* **Scholarship / Exam Qualification**, Conducting Body *(2024)* [[Certificate]](https://example.com)
+* **Academic Prize Winner for University Examination 2024 in Physics**
+Issued by Deshbandhu College, University of Delhi. *(2025)* [[Certificate]](/files/poster_2025.pdf)
+
