@@ -27,6 +27,8 @@ Projects
 
 Skills
 ======
+* Tensor calculus and differential geometry
+* Linear algebra
 * Python programming
 * Statistical analysis 
 * Quantum computing fundamentals 
