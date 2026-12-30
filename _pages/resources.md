@@ -16,8 +16,9 @@ author_profile: true
   A theoretical investigation of the instability of a BEC with attractive interactions (up to three-body).<br>
 
 ## Popular Science & Magazine Articles
-* **"Title of Your Magazine Article"**, *Name of College Magazine*, Deshbandhu College, University of Delhi *(2025)* [[Article PDF]](/files/magazine_article_2025.pdf)  
-  *Brief one-line summary of the topic.*
+* **"The Basics of Black Holes"**<br>
+  *Physica 1.0, Deshbandhu College, University of Delhi* *(2025)* [[Article PDF]](/files/basics_of_black_holes.pdf)<br>
+  Explains the formation and dynamics of Black Holes in the most simplest way.<br>
 
 ## Scholarly Notes & Expository Writing
 * **Title of Notes or Report** *(2025)* [[PDF]](/files/notes_title.pdf)  
