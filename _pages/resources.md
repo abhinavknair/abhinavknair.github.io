@@ -26,5 +26,5 @@ author_profile: true
   Explains the formation and dynamics of Black Holes in the most simplest way.<br>
 
 ## Scholarly Notes & Expository Writing
-* **Bell's Inequality** *(2025)* [[PDF]](/files/bell_inequality.pdf)  
+* **Bell's Inequality** *(2026)* [[PDF]](/files/bell_inequality.pdf)  
   *This note explains the ideas of EPR paradox, and includes a formal mathematical derivation of the Bell-CHSH inequality and its best interpretation.*
