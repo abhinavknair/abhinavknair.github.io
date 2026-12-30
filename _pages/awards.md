@@ -10,8 +10,8 @@ International Conference on Mathematical Sciences and Computational Intelligence
 jointly issued by the Department of Mathematics, P.G.D.A.V. College, University of Delhi, Indian Institute of Technology (IIT), Mandi & National Institute of Technology (NIT), Uttarakhand. *(2026)* [[Certificate]](/files/ICMSCI-2026_best_student_presenter.pdf)
 
 * **Academic Prize Winner for University Examination 2025 in Physics**
-Issued by Deshbandhu College, University of Delhi. *(2026)* [[Certificate]](/files/poster_2025.pdf)
+Issued by Deshbandhu College, University of Delhi. *(2026)* [[Certificate]](/images/annual_prize_year3.jpg)
 
 * **Academic Prize Winner for University Examination 2024 in Physics**
-Issued by Deshbandhu College, University of Delhi. *(2025)* [[Certificate]](/files/poster_2025.pdf)
+Issued by Deshbandhu College, University of Delhi. *(2025)* [[Certificate]](/images/annual_prize_year2.jpg)
 
