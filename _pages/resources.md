@@ -18,7 +18,8 @@ author_profile: true
 ## Popular Science & Magazine Articles
 
 * **"Quantum Entanglement: Exploring the Mysterious Link"** <br>
-  *Physica 1.0, Deshbandhu College, University of Delhi* *(2025)* [[Article PDF]](/files/basics_of_black_holes.pd)<br>
+  *Quarks, Hindu College, University of Delhi* *(2025)* [[Article PDF]](/files/quant_ent_article.pdf)<br>
+  Explains the logic behind quantum entanglement for the layman.<br>
   
 * **"The Basics of Black Holes"** <br>
   *Physica 1.0, Deshbandhu College, University of Delhi* *(2025)* [[Article PDF]](/files/basics_of_black_holes.pdf)<br>
