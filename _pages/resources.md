@@ -27,4 +27,4 @@ author_profile: true
 
 ## Scholarly Notes & Expository Writing
 * **Bell's Inequality** *(2026)* [[PDF]](/files/bell_inequality.pdf)  
-  *This note explains the ideas of EPR paradox, and includes a formal mathematical derivation of the Bell-CHSH inequality and its best interpretation.*
+  This note explains the ideas of EPR paradox, and includes a formal mathematical derivation of the Bell-CHSH inequality and its best interpretation.
