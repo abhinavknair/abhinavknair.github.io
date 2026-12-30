@@ -11,9 +11,11 @@ author_profile: true
 
 
 * **Academic Prize Winner for University Examination 2025 in Physics**
+
   Issued by Deshbandhu College, University of Delhi. *(2026)* [[Certificate]](/images/annual_prize_year3.jpg)
 
 
 * **Academic Prize Winner for University Examination 2024 in Physics**
+
   Issued by Deshbandhu College, University of Delhi. *(2025)* [[Certificate]](/images/annual_prize_year2.jpg)
 
