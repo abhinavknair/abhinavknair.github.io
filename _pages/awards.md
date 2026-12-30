@@ -8,7 +8,8 @@ author_profile: true
 * **Best Student Presenter Award**
 
 International Conference on Mathematical Sciences and Computational Intelligence (ICMSCI).
-jointly issued by the Department of Mathematics, P.G.D.A.V. College, University of Delhi, Indian Institute of Technology (IIT), Mandi & National Institute of Technology (NIT), Uttarakhand. *(2026)* [[Certificate]](/files/ICMSCI-2026_best_student_presenter.pdf)
+
+Jointly issued by the Department of Mathematics, P.G.D.A.V. College, University of Delhi, Indian Institute of Technology (IIT), Mandi & National Institute of Technology (NIT), Uttarakhand. *(2026)* [[Certificate]](/files/ICMSCI-2026_best_student_presenter.pdf)
 
 
 * **Academic Prize Winner for University Examination 2025 in Physics**
