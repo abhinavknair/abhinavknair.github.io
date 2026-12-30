@@ -12,7 +12,7 @@ author_profile: true
   Introduces three-body interaction as a new parameter for controlling the dynamics of bright soliton CNOT gates.<br>
 
 * **A Study of Bose-Einstein Condensate Properties in the Crossover Regime**<br>
-  *Undergraduate dissertation presentation* *(2025)* [[Slides]](/files/icmsci_slides_2026.pdf)<br>
+  *Undergraduate dissertation presentation* *(2025)* [[Slides]](/files/bec_collapse_presentation.pdf)<br>
   A theoretical investigation of the instability of a BEC with attractive interactions (up to three-body).<br>
 
 ## Popular Science & Magazine Articles
