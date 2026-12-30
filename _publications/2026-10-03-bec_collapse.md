@@ -4,7 +4,7 @@ title: "Influence of interactions beyond two-body interaction on the collapse of
 collection: publications
 category: manuscripts
 permalink: /publication/2026-10-03-bec_collapse
-excerpt: 'This paper theoretically addresses the discrepancy between the earlier theoretically predicted and experimentally obtained values of the instability parameter associated with the collapse of a Bose-Einstein condensate.'
+excerpt: 'The paper theoretically addresses the discrepancy between the earlier theoretically predicted and experimentally obtained values of the instability parameter associated with the collapse of a Bose-Einstein condensate.'
 date: 2026-10-03
 venue: 'Nuclear Inst. and Methods in Physics Research, B (Elsevier)'
 # slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
