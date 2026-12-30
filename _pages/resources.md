@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 ## Conference Presentations & Slides
+
 * **Bright Solitons for Quantum Computing**<br>
   *International Conference on Mathematical Sciences and Computational Intelligence (ICMSCI)* *(2026)* [[Slides]](/files/icmsci_slides_2026.pdf)<br>
   Introduces three-body interaction as a new parameter for controlling the dynamics of bright soliton CNOT gates.<br>
