@@ -31,7 +31,7 @@ Skills
 * Linear algebra
 * Python programming
 * Statistical analysis 
-* Quantum computing fundamentals 
+* Quantum computing algorithms 
 * LaTeX
 * Numerical methods
 * Pencil drawing 
