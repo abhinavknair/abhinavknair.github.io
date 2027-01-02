@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* M.Sc. in Physics, Dept. of Physics & Astrophysics, University of Delhi, 2026-2027
+* M.Sc. in Physics, Dept. of Physics & Astrophysics, University of Delhi, 2026-present
 * B.Sc. in Physics (Honours), Deshbandhu College, University of Delhi, 2022-2026
 
 Academic Experience
