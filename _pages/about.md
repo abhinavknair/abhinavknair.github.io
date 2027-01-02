@@ -13,3 +13,5 @@ My areas of particular research interest include:
 * Bose-Einstein condensation
 * Quantum optics
 * Neuroscience 
+
+See some of my computational simulation works here [[Link]]()
