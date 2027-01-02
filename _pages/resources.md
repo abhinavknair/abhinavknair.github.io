@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 ## Scholarly Notes & Expository Writing
-* **Bell's Inequality** [[PDF]](/files/bell_inequality.pdf)<br>  
+* **Bell's Inequality** [[PDF]](/files/bell_inequality.pdf)  
   This note explains the ideas of EPR paradox, and includes a formal mathematical derivation of the Bell-CHSH inequality and its best interpretation.<br>
 
 * **Advanced Statistical Mechanics notes** [[PDF]](https://drive.google.com/file/d/1DiI5hxyLZjKPcr67fy8x-CUn4Kwb2VZL/view?usp=sharing)<br>
